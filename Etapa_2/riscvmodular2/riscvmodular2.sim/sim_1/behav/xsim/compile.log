@@ -1,0 +1,68 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALUctrl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CONF
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ENDGAME.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ENDGAME
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module GAME
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/INIT.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module INIT
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/alu.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module alu
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/clock_divider.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module clock_divider
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/control.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataMem_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/debouncer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module debouncer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module font_rom
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/game_logic.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module game_logic
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/grid.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module grid
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/gui.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module gui
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/immGen.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module immGen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/instruction_rom_ip.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module instruction_rom_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/mux21.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux21
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc_next.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_next
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_7segm
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_bus.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_bus
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_leds.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_leds
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_mando.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_mando
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_timer.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_timer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_uart.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_uart
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module periph_vga
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/register.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module text
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_ctrl_reg.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_ctrl_reg
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_top_integrado
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uniciclo
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo_soc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uniciclo_soc
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/vga_sync.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module vga_sync
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sim_1/new/tb_uniciclo_soc.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_uniciclo_soc

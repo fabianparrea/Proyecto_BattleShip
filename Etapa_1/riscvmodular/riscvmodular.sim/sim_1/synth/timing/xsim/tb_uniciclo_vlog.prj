@@ -1,0 +1,9 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"tb_uniciclo_time_synth.v" \
+
+sv xil_defaultlib  \
+"../../../../../riscv.srcs/sim_1/new/tb_uniciclo.sv" \
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1763507612">
+  <File Type="BITSTR-BMM" Name="uniciclo_soc_bd.bmm"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="uniciclo_soc_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="uniciclo_soc_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR" Name="uniciclo_soc_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="uniciclo_soc.tcl"/>
+  <File Type="OPT-TIMING" Name="uniciclo_soc_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="uniciclo_soc_opt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="uniciclo_soc_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="uniciclo_soc_reports.tcl"/>
+  <File Type="OPT-DRC" Name="uniciclo_soc_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="uniciclo_soc.hwdef"/>
+  <File Type="PWROPT-DCP" Name="uniciclo_soc_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="uniciclo_soc_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="uniciclo_soc_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="uniciclo_soc_placed.dcp"/>
+  <File Type="PLACE-IO" Name="uniciclo_soc_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="uniciclo_soc_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="uniciclo_soc_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="uniciclo_soc_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="uniciclo_soc_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="uniciclo_soc_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="uniciclo_soc_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BGN" Name="uniciclo_soc.bgn"/>
+  <File Type="PLACE-TIMING" Name="uniciclo_soc_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="uniciclo_soc_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="uniciclo_soc.bin"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="uniciclo_soc_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="uniciclo_soc_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="uniciclo_soc_drc_physopted.rpt"/>
+  <File Type="BITSTR-MSK" Name="uniciclo_soc.msk"/>
+  <File Type="PHYSOPT-TIMING" Name="uniciclo_soc_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="uniciclo_soc_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="uniciclo_soc_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="uniciclo_soc_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="uniciclo_soc_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="uniciclo_soc_drc_routed.pb"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="uniciclo_soc.ltx"/>
+  <File Type="ROUTE-DRC-RPX" Name="uniciclo_soc_drc_routed.rpx"/>
+  <File Type="BITSTR-MMI" Name="uniciclo_soc.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="uniciclo_soc_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="uniciclo_soc_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-SYSDEF" Name="uniciclo_soc.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="uniciclo_soc_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="uniciclo_soc_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="uniciclo_soc_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="uniciclo_soc_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="uniciclo_soc_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="uniciclo_soc_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="uniciclo_soc_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="uniciclo_soc_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="uniciclo_soc_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="uniciclo_soc_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="uniciclo_soc_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="uniciclo_soc_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="uniciclo_soc_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="uniciclo_soc_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="uniciclo_soc_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="uniciclo_soc_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="uniciclo_soc_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="uniciclo_soc_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="uniciclo_soc_bus_skew_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="uniciclo_soc.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="uniciclo_soc_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-RBT" Name="uniciclo_soc.rbt"/>
+  <File Type="BITSTR-NKY" Name="uniciclo_soc.nky"/>
+  <File Type="BG-DRC" Name="uniciclo_soc.drc"/>
+  <File Type="RDI-RDI" Name="uniciclo_soc.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/ip/clk_wiz_0_1/clk_wiz_0.xci">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0.xci"/>
+        <Attr Name="ImportTime" Val="1762496764"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/ALUctrl.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/ALUctrl.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/alu.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/alu.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/clock_divider.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/clock_divider.sv"/>
+        <Attr Name="ImportTime" Val="1762497762"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/control.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/control.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/dataMem_ip.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/dataMem_ip.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/debouncer.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/debouncer.sv"/>
+        <Attr Name="ImportTime" Val="1762497496"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/immGen.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/immGen.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/instruction_rom_ip.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/instruction_rom_ip.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/mux21.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/mux21.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/pc.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/pc.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/pc_next.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/pc_next.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/periph_7segm.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/periph_bus.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/periph_leds.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/periph_mando.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/periph_uart.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/register.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/register.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uart_ctrl_reg.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uart_top_integrado.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uniciclo.sv">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/uniciclo.sv"/>
+        <Attr Name="ImportTime" Val="1762823528"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/UART.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/UART_rx.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/UART_tx.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/uniciclo_soc.sv">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Alu_Reg.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/Alu_Reg.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/mainDataPath.sv">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/new/mainDataPath.sv"/>
+        <Attr Name="ImportTime" Val="1762480928"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/program.coe">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/riscv_simfun - copia/riscv.srcs/sources_1/program.coe"/>
+        <Attr Name="ImportTime" Val="1762495060"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="uniciclo_soc"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/new/Basys3_Master.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2019"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+  <BlockFileSet Type="BlockSrcs" Name="dist_mem_gen_0"/>
+  <BlockFileSet Type="BlockSrcs" Name="dist_mem_gen_1"/>
+  <BlockFileSet Type="BlockSrcs" Name="fifo_generator_0"/>
+</GenRun>

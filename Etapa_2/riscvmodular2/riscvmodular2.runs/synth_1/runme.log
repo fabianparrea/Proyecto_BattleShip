@@ -1,0 +1,1390 @@
+
+*** Running vivado
+    with args -log uniciclo_soc.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source uniciclo_soc.tcl
+
+
+****** Vivado v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source uniciclo_soc.tcl -notrace
+Command: synth_design -top uniciclo_soc -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 8440 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 715.703 ; gain = 178.727
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'uniciclo_soc' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo_soc.sv:2]
+	Parameter ADDR_WIDTH bound to: 5 - type: integer 
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (1#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/clk_wiz_0_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'uniciclo' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo.sv:1]
+	Parameter ADDR_WIDTH bound to: 5 - type: integer 
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'register' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/register.sv:1]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDR_WIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'register' (2#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/register.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'immGen' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/immGen.sv:1]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/immGen.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'immGen' (3#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/immGen.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'mux21' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/mux21.sv:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mux21' (4#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/mux21.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'alu' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/alu.sv:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/alu.sv:16]
+INFO: [Synth 8-6155] done synthesizing module 'alu' (5#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/alu.sv:1]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo.sv:102]
+INFO: [Synth 8-6157] synthesizing module 'control' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/control.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'control' (6#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/control.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'ALUctrl' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv:1]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv:8]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv:12]
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv:12]
+INFO: [Synth 8-6155] done synthesizing module 'ALUctrl' (7#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'pc_next' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc_next.sv:1]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc_next.sv:9]
+INFO: [Synth 8-6155] done synthesizing module 'pc_next' (8#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc_next.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'pc' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc.sv:1]
+	Parameter N bound to: 32 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'pc' (9#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/pc.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'uniciclo' (10#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'instruction_rom_ip' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/instruction_rom_ip.sv:1]
+	Parameter WORDS bound to: 32'sb00000000000000000000100000000000 
+	Parameter A_BITS bound to: 32'sb00000000000000000000000000001011 
+INFO: [Synth 8-6157] synthesizing module 'dist_mem_gen_0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/dist_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'dist_mem_gen_0' (11#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/dist_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'instruction_rom_ip' (12#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/instruction_rom_ip.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'periph_bus' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_bus.sv:2]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter RAM_WORDS bound to: 32'sb00000000000000000000010000000000 
+	Parameter MANDO_CTRL_ADDR bound to: 65536 - type: integer 
+	Parameter MANDO_STATE_ADDR bound to: 65540 - type: integer 
+	Parameter LEDS_ADDR bound to: 65552 - type: integer 
+	Parameter SEVENSEG0_ADDR bound to: 65568 - type: integer 
+	Parameter SEVENSEG1_ADDR bound to: 65572 - type: integer 
+	Parameter TIMER_BASE_ADDR bound to: 65616 - type: integer 
+	Parameter VGA_BASE_ADDR bound to: 65632 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'periph_uart' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_uart.sv:2]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter RAM_WORDS bound to: 32'sb00000000000000000000010000000000 
+	Parameter UART_CTRL_ADDR bound to: 64 - type: integer 
+	Parameter UART_DATA_ADDR bound to: 68 - type: integer 
+	Parameter RAM_BASE bound to: 0 - type: integer 
+	Parameter RAM_LIMIT bound to: 32'b00000000000000000000111111111111 
+INFO: [Synth 8-6157] synthesizing module 'dataMem_ip' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv:2]
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter SIZE bound to: 32'sb00000000000000000000010000000000 
+	Parameter ADDR_BITS bound to: 32'sb00000000000000000000000000001010 
+INFO: [Synth 8-6157] synthesizing module 'dist_mem_gen_1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/dist_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'dist_mem_gen_1' (13#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/dist_mem_gen_1_stub.v:6]
+WARNING: [Synth 8-639] system function call 'time' not supported [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv:44]
+INFO: [Synth 8-251] [DMEM] SW:  mem[x] <= 0xxxxxxxxx (addr=0xxxxxxxxx) @t=1'b0 [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv:43]
+WARNING: [Synth 8-639] system function call 'time' not supported [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv:48]
+INFO: [Synth 8-251] [DMEM] LW?: mem[x] -> 0xxxxxxxxx (addr=0xxxxxxxxx) @t=1'b0 [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv:47]
+INFO: [Synth 8-6155] done synthesizing module 'dataMem_ip' (14#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/dataMem_ip.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'uart_top_integrado' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv:2]
+	Parameter BYTE_TIMEOUT_CYCLES bound to: 10000 - type: integer 
+	Parameter GAP_CYCLES bound to: 160 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'fifo_generator_0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/fifo_generator_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'fifo_generator_0' (15#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/.Xil/Vivado-21672-FabianLaptop/realtime/fifo_generator_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'uart_ctrl_reg' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_ctrl_reg.sv:1]
+	Parameter ENVIAR_BIT bound to: 32'sb00000000000000000000000000000000 
+	Parameter LEER_BIT bound to: 32'sb00000000000000000000000000000001 
+	Parameter FTXF_BIT bound to: 32'sb00000000000000000000000000000010 
+	Parameter RXAV_BIT bound to: 32'sb00000000000000000000000000000011 
+	Parameter RXMSB bound to: 32'sb00000000000000000000000000010001 
+	Parameter RXLSB bound to: 32'sb00000000000000000000000000001001 
+	Parameter TXMSB bound to: 32'sb00000000000000000000000000011101 
+	Parameter TXLSB bound to: 32'sb00000000000000000000000000010101 
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_ctrl_reg.sv:79]
+WARNING: [Synth 8-693] zero replication count - replication ignored [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_ctrl_reg.sv:80]
+INFO: [Synth 8-6155] done synthesizing module 'uart_ctrl_reg' (16#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_ctrl_reg.sv:1]
+INFO: [Synth 8-638] synthesizing module 'UART' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART.vhd:20]
+INFO: [Synth 8-3491] module 'UART_tx' declared at 'C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_tx.vhd:8' bound to instance 'U_TX' of component 'UART_tx' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART.vhd:46]
+INFO: [Synth 8-638] synthesizing module 'UART_tx' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_tx.vhd:24]
+	Parameter BAUD_CLK_TICKS bound to: 139 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_tx.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'UART_tx' (17#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_tx.vhd:24]
+INFO: [Synth 8-3491] module 'UART_rx' declared at 'C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_rx.vhd:8' bound to instance 'U_RX' of component 'UART_rx' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART.vhd:57]
+INFO: [Synth 8-638] synthesizing module 'UART_rx' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_rx.vhd:23]
+	Parameter BAUD_X16_CLK_TICKS bound to: 9 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_rx.vhd:81]
+INFO: [Synth 8-256] done synthesizing module 'UART_rx' (18#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART_rx.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'UART' (19#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/UART.vhd:20]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv:140]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv:176]
+WARNING: [Synth 8-6014] Unused sequential element tx_time_cnt_reg was removed.  [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv:119]
+INFO: [Synth 8-6155] done synthesizing module 'uart_top_integrado' (20#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'periph_uart' (21#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_uart.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'periph_leds' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_leds.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'periph_leds' (22#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_leds.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'periph_7segm' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv:2]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv:46]
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv:46]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv:46]
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv:46]
+INFO: [Synth 8-6155] done synthesizing module 'periph_7segm' (23#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_7segm.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'periph_mando' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_mando.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'debouncer' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/debouncer.sv:1]
+	Parameter DIVISOR bound to: 160000 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'clock_divider' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/clock_divider.sv:1]
+	Parameter DIVISOR bound to: 160000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clock_divider' (24#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/clock_divider.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer' (25#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/debouncer.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'periph_mando' (26#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_mando.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'periph_timer' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_timer.sv:1]
+	Parameter CLK_FREQ_HZ bound to: 32'b00000000111101000010010000000000 
+	Parameter TIMEOUT_SECS bound to: 32'b00000000000000000000000000011110 
+	Parameter PRESC_WIDTH bound to: 32'b00000000000000000000000000011000 
+	Parameter SEC_WIDTH bound to: 32'b00000000000000000000000000000101 
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_timer.sv:91]
+INFO: [Synth 8-6155] done synthesizing module 'periph_timer' (27#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_timer.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'periph_vga' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:28]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:100]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:126]
+INFO: [Synth 8-6157] synthesizing module 'game_logic' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/game_logic.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'game_logic' (28#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/game_logic.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'gui' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/gui.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'vga_sync' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/vga_sync.sv:2]
+	Parameter HD bound to: 640 - type: integer 
+	Parameter HF bound to: 16 - type: integer 
+	Parameter HS bound to: 96 - type: integer 
+	Parameter HB bound to: 48 - type: integer 
+	Parameter HMAX bound to: 799 - type: integer 
+	Parameter VD bound to: 480 - type: integer 
+	Parameter VF bound to: 10 - type: integer 
+	Parameter VS bound to: 2 - type: integer 
+	Parameter VB bound to: 33 - type: integer 
+	Parameter VMAX bound to: 524 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'vga_sync' (29#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/vga_sync.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'INIT' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/INIT.sv:1]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter TEXT_WIDTH bound to: 32'sb00000000000000000000000100001000 
+	Parameter X_CENTER bound to: 32'sb00000000000000000000000010111100 
+	Parameter Y_CENTER bound to: 32'sb00000000000000000000000011101100 
+INFO: [Synth 8-6157] synthesizing module 'text' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter MESSAGE bound to: 264'b010100000101001001000101010100110100100101001111010011100100010100100000010001010100110000100000010000100100111101010100010011110100111000100000010001000100010100100000010000110100111101001110010001100100100101010010010011010100000101000011010010010100111101001110 
+	Parameter X_POS bound to: 32'sb00000000000000000000000010111100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000011101100 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b000000000000 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000100001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000110 
+INFO: [Synth 8-6157] synthesizing module 'font_rom' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:3]
+WARNING: [Synth 8-3848] Net font[0][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[1][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[2][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[3][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[4][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[5][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[6][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[7][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[8][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[9][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[10][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[11][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[12][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[13][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[14][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[15][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[16][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[17][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[18][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[19][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[20][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[21][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[22][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[23][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[24][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[25][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[26][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[27][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[28][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[29][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[30][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[31][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[33][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[34][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[35][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[36][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[37][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[38][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[39][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[40][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[41][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[42][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[43][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[44][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[45][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[46][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[47][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[58][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[59][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[60][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[61][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[62][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[63][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[64][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[91][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[92][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[93][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[94][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[95][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[96][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[97][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[98][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[99][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[100][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[101][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[102][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[103][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[104][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[105][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[106][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[107][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[108][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[109][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[110][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[111][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[112][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[113][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[114][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[115][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[116][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[117][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[118][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[119][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[120][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[121][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[122][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[123][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[124][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[125][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[126][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[127][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[0][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[1][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[2][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[3][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[4][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[5][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[6][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[7][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[8][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:9]
+INFO: [Common 17-14] Message 'Synth 8-3848' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6155] done synthesizing module 'font_rom' (30#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/font_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'text' (31#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'INIT' (32#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/INIT.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'CONF' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:3]
+	Parameter BG bound to: 12'b010001111101 
+	Parameter CURSOR_COL bound to: 12'b000000100111 
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000010010 
+	Parameter MESSAGE bound to: 144'b010000110100111101001100010011110101000101010101010001010010000001010011010101010101001100100000010100000100100101000101010110100100000101010011 
+	Parameter X_POS bound to: 32'sb00000000000000000000000000010100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000000101000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000010010000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000101 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized0' (32#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'grid' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/grid.sv:3]
+	Parameter SIZE bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'grid' (33#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/grid.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'CONF' (34#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'GAME' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:3]
+	Parameter BACKGROUND bound to: 12'b010001111101 
+	Parameter GRID_LINES bound to: 12'b000000000001 
+	Parameter CURSOR_COL bound to: 12'b000000100111 
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001001 
+	Parameter MESSAGE bound to: 72'b010010100101010101000111010000010100010001001111010100100010000000110001 
+	Parameter X_POS bound to: 32'sb00000000000000000000000001010000 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000000101000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized1' (34#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized2' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001001 
+	Parameter MESSAGE bound to: 72'b010010100101010101000111010000010100010001001111010100100010000000110010 
+	Parameter X_POS bound to: 32'sb00000000000000000000000101101000 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000000101000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized2' (34#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'GAME' (35#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'ENDGAME' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ENDGAME.sv:1]
+	Parameter COLOR_TEXT bound to: 4095 - type: integer 
+	Parameter BG_COLOR bound to: 1149 - type: integer 
+	Parameter WIN_LEN bound to: 32'sb00000000000000000000000000001111 
+	Parameter WIN_W bound to: 32'sb00000000000000000000000001111000 
+	Parameter WIN_X bound to: 32'sb00000000000000000000000100000100 
+	Parameter WIN_Y bound to: 32'sb00000000000000000000000010010110 
+	Parameter PRESS_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter PRESS_W bound to: 32'sb00000000000000000000000100001000 
+	Parameter PRESS_X bound to: 32'sb00000000000000000000000010111100 
+	Parameter PRESS_Y bound to: 32'sb00000000000000000000000011110000 
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized3' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001111 
+	Parameter MESSAGE bound to: 120'b000000000100011101000001010011100100000100100000010010100101010101000111010000010100010001001111010100100010000000110001 
+	Parameter X_POS bound to: 32'sb00000000000000000000000100000100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000010010110 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b000000000000 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001111000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized3' (35#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized4' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001111 
+	Parameter MESSAGE bound to: 120'b000000000100011101000001010011100100000100100000010010100101010101000111010000010100010001001111010100100010000000110010 
+	Parameter X_POS bound to: 32'sb00000000000000000000000100000100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000010010110 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b000000000000 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001111000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized4' (35#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized5' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter MESSAGE bound to: 264'b010100000101001001000101010100110100100101001111010011100100010100100000010001010100110000100000010000100100111101010100010011110100111000100000010001000100010100100000010000110100111101001110010001100100100101010010010011010100000101000011010010010100111101001110 
+	Parameter X_POS bound to: 32'sb00000000000000000000000010111100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000011110000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b000000000000 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000100001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000110 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized5' (35#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'ENDGAME' (36#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ENDGAME.sv:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/gui.sv:118]
+INFO: [Synth 8-6155] done synthesizing module 'gui' (37#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/gui.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'periph_vga' (38#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:28]
+INFO: [Synth 8-6155] done synthesizing module 'periph_bus' (39#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_bus.sv:2]
+INFO: [Synth 8-6155] done synthesizing module 'uniciclo_soc' (40#1) [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/uniciclo_soc.sv:2]
+WARNING: [Synth 8-3331] design text__parameterized5 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized5 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized4 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized4 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized3 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized3 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized2 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized2 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized1 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized1 has unconnected port reset
+WARNING: [Synth 8-3331] design grid has unconnected port clk
+WARNING: [Synth 8-3331] design grid has unconnected port reset
+WARNING: [Synth 8-3331] design GAME has unconnected port data[31]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[30]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[29]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[28]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[27]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[26]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[25]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[24]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[23]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[22]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[21]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[20]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[19]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[18]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[17]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[16]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[15]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[14]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[13]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[12]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[11]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[10]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[9]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[8]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[7]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[6]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[5]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[4]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[3]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[2]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[1]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[0]
+WARNING: [Synth 8-3331] design text__parameterized0 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized0 has unconnected port reset
+WARNING: [Synth 8-3331] design text has unconnected port clk
+WARNING: [Synth 8-3331] design text has unconnected port reset
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[31]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[30]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[29]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[28]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[27]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[26]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[25]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[24]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[23]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[22]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[21]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[20]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[19]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[18]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[17]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[16]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[15]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[14]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[13]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[12]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[11]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[10]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[9]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[8]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[7]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[6]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[5]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[4]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[3]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[2]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[1]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[0]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[31]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[30]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[29]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[28]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[27]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[26]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[25]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[24]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[23]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[22]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[21]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[20]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[19]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[18]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[17]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[16]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[15]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[14]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[13]
+WARNING: [Synth 8-3331] design periph_timer has unconnected port bus_wdata[12]
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 784.070 ; gain = 247.094
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 784.070 ; gain = 247.094
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 784.070 ; gain = 247.094
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/dist_mem_gen_0/dist_mem_gen_0/dist_mem_gen_0_in_context.xdc] for cell 'u_irom/u_rom'
+Finished Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/dist_mem_gen_0/dist_mem_gen_0/dist_mem_gen_0_in_context.xdc] for cell 'u_irom/u_rom'
+Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/dist_mem_gen_1/dist_mem_gen_1/dist_mem_gen_1_in_context.xdc] for cell 'u_dbus/u_mem_uart/u_dmem/u_dmem'
+Finished Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/dist_mem_gen_1/dist_mem_gen_1/dist_mem_gen_1_in_context.xdc] for cell 'u_dbus/u_mem_uart/u_dmem/u_dmem'
+Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0/fifo_generator_0_in_context.xdc] for cell 'u_dbus/u_mem_uart/u_uart/u_fifo_tx'
+Finished Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0/fifo_generator_0_in_context.xdc] for cell 'u_dbus/u_mem_uart/u_uart/u_fifo_tx'
+Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0/fifo_generator_0_in_context.xdc] for cell 'u_dbus/u_mem_uart/u_uart/u_fifo_rx'
+Finished Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/fifo_generator_0/fifo_generator_0/fifo_generator_0_in_context.xdc] for cell 'u_dbus/u_mem_uart/u_uart/u_fifo_rx'
+Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'u_clk'
+Finished Parsing XDC File [c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'u_clk'
+Parsing XDC File [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/constrs_1/new/Basys3_Master.xdc]
+Finished Parsing XDC File [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/constrs_1/new/Basys3_Master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/constrs_1/new/Basys3_Master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/uniciclo_soc_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/uniciclo_soc_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 940.863 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 940.863 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 940.863 ; gain = 403.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 940.863 ; gain = 403.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for CLK. (constraint file  c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0/clk_wiz_0_in_context.xdc, line 4).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for CLK. (constraint file  c:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0/clk_wiz_0_in_context.xdc, line 5).
+Applied set_property DONT_TOUCH = true for u_irom/u_rom. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for u_dbus/u_mem_uart/u_dmem/u_dmem. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for u_dbus/u_mem_uart/u_uart/u_fifo_rx. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for u_dbus/u_mem_uart/u_uart/u_fifo_tx. (constraint file  auto generated constraint, line ).
+Applied set_property DONT_TOUCH = true for u_clk. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 940.863 ; gain = 403.887
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5546] ROM "ALUOp" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-802] inferred FSM for state register 'tx_state_reg' in module 'UART_tx'
+INFO: [Synth 8-802] inferred FSM for state register 'rx_state_reg' in module 'UART_rx'
+INFO: [Synth 8-802] inferred FSM for state register 'txst_reg' in module 'uart_top_integrado'
+INFO: [Synth 8-802] inferred FSM for state register 'lstate_reg' in module 'uart_top_integrado'
+INFO: [Synth 8-5544] ROM "txst" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'game_logic'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'CONF'
+INFO: [Synth 8-5544] ROM "preview_ships" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "preview_ships" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                             0001 |                               00
+                   start |                             0010 |                               01
+                    data |                             0100 |                               10
+                    stop |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'tx_state_reg' using encoding 'one-hot' in module 'UART_tx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                               00 |                               00
+                   start |                               01 |                               01
+                    data |                               10 |                               10
+                    stop |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rx_state_reg' using encoding 'sequential' in module 'UART_rx'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  L_IDLE |                             0001 |                               00
+                   L_POP |                             0010 |                               01
+                  L_WAIT |                             0100 |                               10
+                 L_LATCH |                             1000 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'lstate_reg' using encoding 'one-hot' in module 'uart_top_integrado'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  T_IDLE |                            00001 |                              000
+                   T_POP |                            00010 |                              001
+                 T_LATCH |                            00100 |                              010
+                 T_START |                            01000 |                              011
+               T_GAPWAIT |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'txst_reg' using encoding 'one-hot' in module 'uart_top_integrado'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    INIT |                               00 |                               00
+                    CONF |                               01 |                               01
+                    GAME |                               10 |                               10
+                 ENDGAME |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'game_logic'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      S5 |                              000 |                              000
+                      S4 |                              001 |                              001
+                     S3A |                              010 |                              010
+                     S3B |                              011 |                              011
+                      S2 |                              100 |                              100
+                    DONE |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'CONF'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 940.863 ; gain = 403.887
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------------+------------+----------+
+|      |RTL Partition             |Replication |Instances |
++------+--------------------------+------------+----------+
+|1     |font_rom                  |           7|      7876|
+|2     |text__GC0                 |           1|       394|
+|3     |INIT__GC0                 |           1|        35|
+|4     |text__parameterized0__GC0 |           1|       710|
+|5     |grid                      |           4|      7173|
+|6     |CONF__GC0                 |           1|       159|
+|7     |text__parameterized1__GC0 |           1|       480|
+|8     |text__parameterized2__GC0 |           1|       478|
+|9     |GAME__GC0                 |           1|       305|
+|10    |text__parameterized3__GC0 |           1|       645|
+|11    |text__parameterized4__GC0 |           1|       642|
+|12    |text__parameterized5__GC0 |           1|       391|
+|13    |ENDGAME__GC0              |           1|       121|
+|14    |gui__GC0                  |           1|       441|
+|15    |periph_vga__GC0           |           1|       520|
+|16    |periph_bus__GC0           |           1|      5142|
+|17    |uniciclo_soc__GC0         |           1|      3319|
++------+--------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 20    
+	   3 Input     32 Bit       Adders := 17    
+	   2 Input     24 Bit       Adders := 1     
+	   2 Input     18 Bit       Adders := 6     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 9     
+	   3 Input     10 Bit       Adders := 8     
+	   2 Input      8 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 5     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 7     
+	               24 Bit    Registers := 1     
+	               18 Bit    Registers := 6     
+	               16 Bit    Registers := 2     
+	               10 Bit    Registers := 3     
+	                8 Bit    Registers := 6     
+	                6 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 10    
+	                3 Bit    Registers := 2     
+	                1 Bit    Registers := 63    
++---RAMs : 
+	             1024 Bit         RAMs := 1     
++---Muxes : 
+	   6 Input     32 Bit        Muxes := 2     
+	   2 Input     32 Bit        Muxes := 15    
+	   4 Input     32 Bit        Muxes := 1     
+	   2 Input     24 Bit        Muxes := 1     
+	   2 Input     18 Bit        Muxes := 6     
+	   4 Input     16 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 21    
+	   4 Input     12 Bit        Muxes := 6     
+	   2 Input     10 Bit        Muxes := 1     
+	   2 Input      8 Bit        Muxes := 3     
+	   4 Input      8 Bit        Muxes := 2     
+	   3 Input      8 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 7     
+	  32 Input      7 Bit        Muxes := 1     
+	   2 Input      6 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 3     
+	   2 Input      4 Bit        Muxes := 4     
+	   4 Input      4 Bit        Muxes := 2     
+	   8 Input      4 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 2     
+	   4 Input      3 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 3     
+	   8 Input      2 Bit        Muxes := 1     
+	   6 Input      1 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 26    
+	   8 Input      1 Bit        Muxes := 13    
+	   4 Input      1 Bit        Muxes := 13    
+	   3 Input      1 Bit        Muxes := 3     
+	   5 Input      1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module text 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+Module INIT 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+Module text__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module grid 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     32 Bit       Adders := 4     
+	   2 Input     32 Bit       Adders := 2     
+	   3 Input     10 Bit       Adders := 2     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+Module CONF 
+Detailed RTL Component Info : 
++---Muxes : 
+	   6 Input     32 Bit        Muxes := 1     
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+	   6 Input      1 Bit        Muxes := 1     
+Module text__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module text__parameterized2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module GAME 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 1     
+Module text__parameterized3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+Module text__parameterized4 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+Module text__parameterized5 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+Module ENDGAME 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+Module vga_sync 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 2     
+Module gui 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+Module game_logic 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+Module periph_vga 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 5     
+	                4 Bit    Registers := 6     
+	                1 Bit    Registers := 9     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 7     
+	   8 Input      1 Bit        Muxes := 7     
+Module dataMem_ip 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input     10 Bit        Muxes := 1     
+Module uart_ctrl_reg 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module UART_tx 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 2     
+	   4 Input      1 Bit        Muxes := 6     
+Module UART_rx 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                8 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input      8 Bit        Muxes := 2     
+	   4 Input      8 Bit        Muxes := 2     
+	   2 Input      4 Bit        Muxes := 3     
+	   4 Input      4 Bit        Muxes := 1     
+	   4 Input      3 Bit        Muxes := 1     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 3     
+	   3 Input      1 Bit        Muxes := 3     
+	   4 Input      1 Bit        Muxes := 5     
+Module uart_top_integrado 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     16 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
+	                8 Bit    Registers := 2     
+	                1 Bit    Registers := 5     
++---Muxes : 
+	   4 Input     16 Bit        Muxes := 1     
+	   3 Input      8 Bit        Muxes := 1     
+	   4 Input      1 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 1     
+	   5 Input      1 Bit        Muxes := 3     
+Module periph_uart 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+Module periph_leds 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 1     
+Module periph_7segm 
+Detailed RTL Component Info : 
++---Registers : 
+	                4 Bit    Registers := 2     
++---Muxes : 
+	  32 Input      7 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 1     
+Module clock_divider__1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer__1 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module clock_divider__2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer__2 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module clock_divider__3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer__3 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module clock_divider__4 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer__4 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module clock_divider__5 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer__5 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module clock_divider 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module periph_mando 
+Detailed RTL Component Info : 
++---Registers : 
+	                6 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input      6 Bit        Muxes := 1     
+Module periph_timer 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     24 Bit       Adders := 1     
+	   2 Input      5 Bit       Adders := 1     
++---Registers : 
+	               24 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 3     
+	   2 Input     24 Bit        Muxes := 1     
+	   2 Input      5 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 11    
+Module periph_bus 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module register 
+Detailed RTL Component Info : 
++---RAMs : 
+	             1024 Bit         RAMs := 1     
+Module immGen 
+Detailed RTL Component Info : 
++---Muxes : 
+	   6 Input     32 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 1     
+Module mux21 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 1     
+Module alu 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   3 Input     32 Bit       Adders := 1     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+Module control 
+Detailed RTL Component Info : 
++---Muxes : 
+	   8 Input      2 Bit        Muxes := 1     
+	   8 Input      1 Bit        Muxes := 6     
+Module ALUctrl 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      4 Bit        Muxes := 1     
+	   8 Input      4 Bit        Muxes := 1     
+	   2 Input      3 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+Module pc_next 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 3     
++---Muxes : 
+	   4 Input     32 Bit        Muxes := 1     
+Module pc 
+Detailed RTL Component Info : 
++---Registers : 
+	               32 Bit    Registers := 1     
+Module uniciclo 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     32 Bit        Muxes := 2     
+	   2 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-5546] ROM "control_uut/ALUOp" won't be mapped to RAM because it is too sparse
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:28 . Memory (MB): peak = 940.863 ; gain = 403.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Preliminary Mapping  Report (see note below)
++-------------+----------------------------+-----------+----------------------+---------------+
+|Module Name  | RTL Object                 | Inference | Size (Depth x Width) | Primitives    | 
++-------------+----------------------------+-----------+----------------------+---------------+
+|uniciclo_soc | core/reg_uut/registers_reg | Implied   | 32 x 32              | RAM32M x 12   | 
++-------------+----------------------------+-----------+----------------------+---------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------------+------------+----------+
+|      |RTL Partition             |Replication |Instances |
++------+--------------------------+------------+----------+
+|1     |font_rom                  |           7|       341|
+|2     |text__GC0                 |           1|       154|
+|3     |INIT__GC0                 |           1|         1|
+|4     |text__parameterized0__GC0 |           1|       101|
+|5     |grid                      |           1|       775|
+|6     |CONF__GC0                 |           1|        67|
+|7     |text__parameterized1__GC0 |           1|        66|
+|8     |text__parameterized2__GC0 |           1|        71|
+|9     |GAME__GC0                 |           1|        60|
+|10    |text__parameterized3__GC0 |           1|        86|
+|11    |text__parameterized4__GC0 |           1|        82|
+|12    |text__parameterized5__GC0 |           1|       147|
+|13    |ENDGAME__GC0              |           1|        14|
+|14    |gui__GC0                  |           1|       182|
+|15    |periph_vga__GC0           |           1|       602|
+|16    |periph_bus__GC0           |           1|      1582|
+|17    |uniciclo_soc__GC0         |           1|      2140|
+|18    |grid__1                   |           1|      1391|
+|19    |grid__2                   |           1|      1451|
+|20    |grid__3                   |           1|      1481|
++------+--------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5578] Moved timing constraint from pin 'u_clk/clk_out1' to pin 'u_clk/bbstub_clk_out1/O'
+INFO: [Synth 8-5578] Moved timing constraint from pin 'u_clk/clk_out2' to pin 'u_clk/bbstub_clk_out2/O'
+INFO: [Synth 8-5819] Moved 2 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 940.863 ; gain = 403.887
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:42 ; elapsed = 00:00:45 . Memory (MB): peak = 1098.410 ; gain = 561.434
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Distributed RAM: Final Mapping  Report
++-------------+----------------------------+-----------+----------------------+---------------+
+|Module Name  | RTL Object                 | Inference | Size (Depth x Width) | Primitives    | 
++-------------+----------------------------+-----------+----------------------+---------------+
+|uniciclo_soc | core/reg_uut/registers_reg | Implied   | 32 x 32              | RAM32M x 12   | 
++-------------+----------------------------+-----------+----------------------+---------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------------+------------+----------+
+|      |RTL Partition             |Replication |Instances |
++------+--------------------------+------------+----------+
+|1     |font_rom                  |           7|       341|
+|2     |text__GC0                 |           1|       154|
+|3     |INIT__GC0                 |           1|         1|
+|4     |text__parameterized0__GC0 |           1|       101|
+|5     |grid                      |           1|       775|
+|6     |CONF__GC0                 |           1|        67|
+|7     |text__parameterized1__GC0 |           1|        66|
+|8     |text__parameterized2__GC0 |           1|        71|
+|9     |GAME__GC0                 |           1|        60|
+|10    |text__parameterized3__GC0 |           1|        86|
+|11    |text__parameterized4__GC0 |           1|        82|
+|12    |text__parameterized5__GC0 |           1|       147|
+|13    |ENDGAME__GC0              |           1|        14|
+|14    |gui__GC0                  |           1|       182|
+|15    |grid__1                   |           1|      1391|
+|16    |grid__2                   |           1|      1451|
+|17    |grid__3                   |           1|      1481|
+|18    |uniciclo_soc_GT0          |           1|      4220|
++------+--------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:46 ; elapsed = 00:00:48 . Memory (MB): peak = 1116.695 ; gain = 579.719
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:47 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------+----------+
+|      |BlackBox name    |Instances |
++------+-----------------+----------+
+|1     |clk_wiz_0        |         1|
+|2     |dist_mem_gen_1   |         1|
+|3     |fifo_generator_0 |         2|
+|4     |dist_mem_gen_0   |         1|
++------+-----------------+----------+
+
+Report Cell Usage: 
++------+--------------------+------+
+|      |Cell                |Count |
++------+--------------------+------+
+|1     |clk_wiz_0           |     1|
+|2     |dist_mem_gen_0      |     1|
+|3     |dist_mem_gen_1      |     1|
+|4     |fifo_generator_0    |     1|
+|5     |fifo_generator_0__2 |     1|
+|6     |CARRY4              |   953|
+|7     |LUT1                |   460|
+|8     |LUT2                |  2744|
+|9     |LUT3                |   227|
+|10    |LUT4                |   354|
+|11    |LUT5                |   354|
+|12    |LUT6                |  1128|
+|13    |MUXF7               |   106|
+|14    |MUXF8               |     9|
+|15    |RAM32M              |    12|
+|16    |FDCE                |   435|
+|17    |FDPE                |     1|
+|18    |FDRE                |   176|
+|19    |FDSE                |    10|
+|20    |IBUF                |     8|
+|21    |OBUF                |    51|
++------+--------------------+------+
+
+Report Instance Areas: 
++------+-----------------------+---------------------+------+
+|      |Instance               |Module               |Cells |
++------+-----------------------+---------------------+------+
+|1     |top                    |                     |  7132|
+|2     |  core                 |uniciclo             |   588|
+|3     |    alu_uut            |alu                  |    52|
+|4     |    pc_next_uut        |pc_next              |    16|
+|5     |    pc_uut             |pc                   |   107|
+|6     |    reg_uut            |register             |   401|
+|7     |  u_dbus               |periph_bus           |  5907|
+|8     |    u_7seg             |periph_7segm         |    44|
+|9     |    u_leds             |periph_leds          |    16|
+|10    |    u_mando            |periph_mando         |   336|
+|11    |      u_db0            |debouncer            |    54|
+|12    |        u_div          |clock_divider_18     |    48|
+|13    |      u_db1            |debouncer_9          |    55|
+|14    |        u_div          |clock_divider_17     |    48|
+|15    |      u_db2            |debouncer_10         |    54|
+|16    |        u_div          |clock_divider_16     |    48|
+|17    |      u_db3            |debouncer_11         |    54|
+|18    |        u_div          |clock_divider_15     |    48|
+|19    |      u_db4            |debouncer_12         |    55|
+|20    |        u_div          |clock_divider_14     |    48|
+|21    |      u_db5            |debouncer_13         |    55|
+|22    |        u_div          |clock_divider        |    48|
+|23    |    u_mem_uart         |periph_uart          |   355|
+|24    |      u_dmem           |dataMem_ip           |   110|
+|25    |      u_uart           |uart_top_integrado   |   245|
+|26    |        u_regs         |uart_ctrl_reg        |     5|
+|27    |        u_uart         |UART                 |   127|
+|28    |          U_RX         |UART_rx              |    70|
+|29    |          U_TX         |UART_tx              |    57|
+|30    |    u_timer            |periph_timer         |    71|
+|31    |    u_vga              |periph_vga           |  5085|
+|32    |      game_logic_inst  |game_logic           |     7|
+|33    |      gui_inst         |gui                  |  4854|
+|34    |        INIT_inst      |INIT                 |    92|
+|35    |          text_inst    |text                 |    92|
+|36    |            font_inst  |font_rom             |    92|
+|37    |        END_inst       |ENDGAME              |   285|
+|38    |          press_text   |text__parameterized5 |    85|
+|39    |            font_inst  |font_rom_5           |    85|
+|40    |          text_p1      |text__parameterized3 |   100|
+|41    |            font_inst  |font_rom_4           |   100|
+|42    |          text_p2      |text__parameterized4 |   100|
+|43    |            font_inst  |font_rom_3           |   100|
+|44    |        CONF_inst      |CONF                 |  1527|
+|45    |          player_grid  |grid_6               |   428|
+|46    |          preview_grid |grid_7               |  1004|
+|47    |          title        |text__parameterized0 |    87|
+|48    |            font_inst  |font_rom_8           |    87|
+|49    |        GAME_inst      |GAME                 |  2176|
+|50    |          enemy_grid   |grid                 |  1008|
+|51    |          label_enemy  |text__parameterized2 |    61|
+|52    |            font_inst  |font_rom_2           |    61|
+|53    |          label_player |text__parameterized1 |    93|
+|54    |            font_inst  |font_rom_1           |    93|
+|55    |          player_grid  |grid_0               |  1014|
+|56    |        vga_sync_unit  |vga_sync             |   762|
+|57    |  u_irom               |instruction_rom_ip   |   575|
++------+-----------------------+---------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:43 ; elapsed = 00:00:48 . Memory (MB): peak = 1120.648 ; gain = 426.879
+Synthesis Optimization Complete : Time (s): cpu = 00:00:48 ; elapsed = 00:00:50 . Memory (MB): peak = 1120.648 ; gain = 583.672
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 1080 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 1 inverter(s) to 12 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1120.648 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 12 instances were transformed.
+  RAM32M => RAM32M (inverted pins: WCLK) (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 12 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+151 Infos, 205 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:53 ; elapsed = 00:00:56 . Memory (MB): peak = 1120.648 ; gain = 827.062
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1120.648 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.runs/synth_1/uniciclo_soc.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file uniciclo_soc_utilization_synth.rpt -pb uniciclo_soc_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 26 02:34:26 2025...

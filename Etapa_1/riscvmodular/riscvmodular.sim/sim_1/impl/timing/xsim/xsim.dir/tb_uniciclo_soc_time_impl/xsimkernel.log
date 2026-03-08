@@ -1,0 +1,7 @@
+Running: xsim.dir/tb_uniciclo_soc_time_impl/xsimk.exe -simmode gui -wdb tb_uniciclo_soc_time_impl.wdb -simrunnum 0 -socket 62016
+Design successfully loaded
+Design Loading Memory Usage: 62088 KB (Peak: 62088 KB)
+Design Loading CPU Usage: 140 ms
+Simulation completed
+Simulation Memory Usage: 85448 KB (Peak: 85448 KB)
+Simulation CPU Usage: 23484 ms

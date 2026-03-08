@@ -1,0 +1,94 @@
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe -wto 908ac225747a4da79c996284ff11a1bd --incr --debug typical --relax --mt 2 -L fifo_generator_v13_2_4 -L xil_defaultlib -L dist_mem_gen_v8_0_13 -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_uniciclo_soc_behav xil_defaultlib.tb_uniciclo_soc xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+WARNING: [VRFC 10-3091] actual bit length 3 differs from formal bit length 4 for port 'addr' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_bus.sv:178]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 100 for port 'player_ships' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:187]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 100 for port 'player_hits' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:188]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 100 for port 'player_misses' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:189]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 100 for port 'enemy_hits' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:190]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 100 for port 'enemy_misses' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/periph_vga.sv:191]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:111]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:112]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:113]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:114]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:217]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:218]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:219]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/CONF.sv:220]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:49]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:50]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:51]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:52]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:77]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y0' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:78]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'x1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:79]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 10 for port 'y1' [C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/GAME.sv:80]
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/fabia/Documents/TEC/riscvmodular2/riscvmodular2.srcs/sources_1/new/ALUctrl.sv" Line 1. Module ALUctrl doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling module unisims_ver.IBUF
+Compiling module unisims_ver.PLLE2_ADV(CLKFBOUT_MULT=12,CLKIN...
+Compiling module unisims_ver.BUFG
+Compiling module xil_defaultlib.clk_wiz_0_clk_wiz
+Compiling module xil_defaultlib.clk_wiz_0
+Compiling module xil_defaultlib.register
+Compiling module xil_defaultlib.immGen
+Compiling module xil_defaultlib.mux21
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.control
+Compiling module xil_defaultlib.ALUctrl
+Compiling module xil_defaultlib.pc_next
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.uniciclo
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.dist_mem_gen_0
+Compiling module xil_defaultlib.instruction_rom_ip_default
+Compiling module dist_mem_gen_v8_0_13.dist_mem_gen_v8_0_13(C_FAMILY="a...
+Compiling module xil_defaultlib.dist_mem_gen_1
+Compiling module xil_defaultlib.dataMem_ip_default
+Compiling module fifo_generator_v13_2_4.fifo_generator_v13_2_4_bhv_ver_s...
+Compiling module fifo_generator_v13_2_4.fifo_generator_v13_2_4_CONV_VER(...
+Compiling module fifo_generator_v13_2_4.fifo_generator_vlog_beh(C_COMMON...
+Compiling module xil_defaultlib.fifo_generator_0
+Compiling module xil_defaultlib.uart_ctrl_reg
+Compiling architecture behavioral of entity xil_defaultlib.UART_tx [uart_tx_default]
+Compiling architecture behavioral of entity xil_defaultlib.UART_rx [uart_rx_default]
+Compiling architecture rtl of entity xil_defaultlib.UART [uart_default]
+Compiling module xil_defaultlib.uart_top_integrado
+Compiling module xil_defaultlib.periph_uart_default
+Compiling module xil_defaultlib.periph_leds
+Compiling module xil_defaultlib.periph_7segm
+Compiling module xil_defaultlib.clock_divider
+Compiling module xil_defaultlib.debouncer
+Compiling module xil_defaultlib.periph_mando
+Compiling module xil_defaultlib.periph_timer_default
+Compiling module xil_defaultlib.game_logic
+Compiling module xil_defaultlib.vga_sync_default
+Compiling module xil_defaultlib.font_rom
+Compiling module xil_defaultlib.text(TEXT_LEN=33,MESSAGE="PRESIO...
+Compiling module xil_defaultlib.INIT_default
+Compiling module xil_defaultlib.text(TEXT_LEN=18,MESSAGE="COLOQU...
+Compiling module xil_defaultlib.grid
+Compiling module xil_defaultlib.CONF
+Compiling module xil_defaultlib.text(TEXT_LEN=9,MESSAGE="JUGADOR...
+Compiling module xil_defaultlib.text(TEXT_LEN=9,MESSAGE="JUGADOR...
+Compiling module xil_defaultlib.GAME
+Compiling module xil_defaultlib.text(TEXT_LEN=15,MESSAGE="GANA_J...
+Compiling module xil_defaultlib.text(TEXT_LEN=15,MESSAGE="GANA_J...
+Compiling module xil_defaultlib.text(TEXT_LEN=33,MESSAGE="PRESIO...
+Compiling module xil_defaultlib.ENDGAME_default
+Compiling module xil_defaultlib.gui
+Compiling module xil_defaultlib.periph_vga
+Compiling module xil_defaultlib.periph_bus
+Compiling module xil_defaultlib.uniciclo_soc
+Compiling module xil_defaultlib.tb_uniciclo_soc
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_uniciclo_soc_behav

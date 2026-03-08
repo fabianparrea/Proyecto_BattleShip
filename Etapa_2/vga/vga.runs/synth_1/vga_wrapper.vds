@@ -1,0 +1,880 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Sun Nov 23 20:53:30 2025
+# Process ID: 8640
+# Current directory: C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.runs/synth_1
+# Command line: vivado.exe -log vga_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source vga_wrapper.tcl
+# Log file: C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.runs/synth_1/vga_wrapper.vds
+# Journal file: C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source vga_wrapper.tcl -notrace
+Command: synth_design -top vga_wrapper -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 7772 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 714.309 ; gain = 178.785
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'vga_wrapper' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/vga_wrapper.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'vga_clk' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.runs/synth_1/.Xil/Vivado-8640-FabianLaptop/realtime/vga_clk_stub.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'vga_clk' (1#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.runs/synth_1/.Xil/Vivado-8640-FabianLaptop/realtime/vga_clk_stub.v:5]
+INFO: [Synth 8-6157] synthesizing module 'debouncer' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/debouncer.sv:1]
+	Parameter DIVISOR bound to: 160000 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'clock_divider' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/clock_divider.sv:1]
+	Parameter DIVISOR bound to: 160000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clock_divider' (2#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/clock_divider.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'debouncer' (3#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/debouncer.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'game_logic' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/game_logic.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'game_logic' (4#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/game_logic.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'gui' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/gui.sv:1]
+INFO: [Synth 8-6157] synthesizing module 'vga_sync' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/vga_sync.sv:2]
+	Parameter HD bound to: 640 - type: integer 
+	Parameter HF bound to: 16 - type: integer 
+	Parameter HS bound to: 96 - type: integer 
+	Parameter HB bound to: 48 - type: integer 
+	Parameter HMAX bound to: 799 - type: integer 
+	Parameter VD bound to: 480 - type: integer 
+	Parameter VF bound to: 10 - type: integer 
+	Parameter VS bound to: 2 - type: integer 
+	Parameter VB bound to: 33 - type: integer 
+	Parameter VMAX bound to: 524 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'vga_sync' (5#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/vga_sync.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'INIT' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/INIT.sv:6]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter TEXT_WIDTH bound to: 32'sb00000000000000000000000100001000 
+	Parameter X_CENTER bound to: 32'sb00000000000000000000000010111100 
+	Parameter Y_CENTER bound to: 32'sb00000000000000000000000011101100 
+INFO: [Synth 8-6157] synthesizing module 'text' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter MESSAGE bound to: 264'b010100000101001001000101010100110100100101001111010011100100010100100000010001010100110000100000010000100100111101010100010011110100111000100000010001000100010100100000010000110100111101001110010001100100100101010010010011010100000101000011010010010100111101001110 
+	Parameter X_POS bound to: 32'sb00000000000000000000000010111100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000011101100 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000100001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000110 
+INFO: [Synth 8-6157] synthesizing module 'font_rom' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:3]
+WARNING: [Synth 8-3848] Net font[0][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[1][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[2][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[3][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[4][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[5][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[6][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[7][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[8][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[9][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[10][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[11][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[12][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[13][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[14][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[15][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[16][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[17][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[18][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[19][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[20][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[21][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[22][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[23][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[24][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[25][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[26][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[27][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[28][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[29][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[30][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[31][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[33][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[34][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[35][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[36][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[37][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[38][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[39][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[40][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[41][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[42][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[43][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[44][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[45][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[46][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[47][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[58][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[59][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[60][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[61][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[62][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[63][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[64][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[91][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[92][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[93][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[94][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[95][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[96][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[97][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[98][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[99][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[100][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[101][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[102][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[103][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[104][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[105][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[106][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[107][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[108][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[109][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[110][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[111][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[112][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[113][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[114][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[115][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[116][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[117][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[118][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[119][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[120][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[121][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[122][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[123][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[124][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[125][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[126][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[127][0] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[0][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[1][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[2][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[3][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[4][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[5][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[6][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[7][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+WARNING: [Synth 8-3848] Net font[8][1] in module/entity font_rom does not have driver. [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:9]
+INFO: [Common 17-14] Message 'Synth 8-3848' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6155] done synthesizing module 'font_rom' (6#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/font_rom.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'text' (7#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'INIT' (8#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/INIT.sv:6]
+INFO: [Synth 8-6157] synthesizing module 'CONF' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/CONF.sv:3]
+	Parameter PREVIEW_BG bound to: 12'b010001111101 
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized0' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000010010 
+	Parameter MESSAGE bound to: 144'b010000110100111101001100010011110101000101010101010001010010000001010011010101010101001100100000010100000100100101000101010110100100000101010011 
+	Parameter X_POS bound to: 32'sb00000000000000000000000000010100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000000101000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000010010000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000101 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized0' (8#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'grid' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/grid.sv:3]
+	Parameter SIZE bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'grid' (9#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/grid.sv:3]
+INFO: [Synth 8-6155] done synthesizing module 'CONF' (10#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/CONF.sv:3]
+INFO: [Synth 8-6157] synthesizing module 'GAME' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/GAME.sv:2]
+	Parameter BACKGROUND bound to: 12'b010001111101 
+	Parameter GRID_LINES bound to: 12'b000000000001 
+	Parameter TEXT_WHITE bound to: 12'b111111111111 
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized1' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001001 
+	Parameter MESSAGE bound to: 72'b010010100101010101000111010000010100010001001111010100100010000000110001 
+	Parameter X_POS bound to: 32'sb00000000000000000000000001010000 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000000101000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized1' (10#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized2' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001001 
+	Parameter MESSAGE bound to: 72'b010010100101010101000111010000010100010001001111010100100010000000110010 
+	Parameter X_POS bound to: 32'sb00000000000000000000000101101000 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000000101000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized2' (10#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'GAME' (11#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/GAME.sv:2]
+INFO: [Synth 8-6157] synthesizing module 'ENDGAME' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/ENDGAME.sv:3]
+	Parameter COLOR_TEXT bound to: 4095 - type: integer 
+	Parameter BG_COLOR bound to: 1149 - type: integer 
+	Parameter WIN_LEN bound to: 32'sb00000000000000000000000000001111 
+	Parameter WIN_W bound to: 32'sb00000000000000000000000001111000 
+	Parameter WIN_X bound to: 32'sb00000000000000000000000100000100 
+	Parameter WIN_Y bound to: 32'sb00000000000000000000000010010110 
+	Parameter PRESS_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter PRESS_W bound to: 32'sb00000000000000000000000100001000 
+	Parameter PRESS_X bound to: 32'sb00000000000000000000000010111100 
+	Parameter PRESS_Y bound to: 32'sb00000000000000000000000011110000 
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized3' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001111 
+	Parameter MESSAGE bound to: 120'b000000000100011101000001010011100100000100100000010010100101010101000111010000010100010001001111010100100010000000110001 
+	Parameter X_POS bound to: 32'sb00000000000000000000000100000100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000010010110 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001111000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized3' (11#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized4' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000001111 
+	Parameter MESSAGE bound to: 120'b000000000100011101000001010011100100000100100000010010100101010101000111010000010100010001001111010100100010000000110010 
+	Parameter X_POS bound to: 32'sb00000000000000000000000100000100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000010010110 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b010001111101 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000001111000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000100 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized4' (11#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6157] synthesizing module 'text__parameterized5' [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+	Parameter TEXT_LEN bound to: 32'sb00000000000000000000000000100001 
+	Parameter MESSAGE bound to: 264'b010100000101001001000101010100110100100101001111010011100100010100100000010001010100110000100000010000100100111101010100010011110100111000100000010001000100010100100000010000110100111101001110010001100100100101010010010011010100000101000011010010010100111101001110 
+	Parameter X_POS bound to: 32'sb00000000000000000000000010111100 
+	Parameter Y_POS bound to: 32'sb00000000000000000000000011110000 
+	Parameter COLOR bound to: 12'b111111111111 
+	Parameter BG_COLOR bound to: 12'b000000000000 
+	Parameter CHAR_W bound to: 32'sb00000000000000000000000000001000 
+	Parameter CHAR_H bound to: 32'sb00000000000000000000000000001000 
+	Parameter WIDTH bound to: 32'sb00000000000000000000000100001000 
+	Parameter HEIGHT bound to: 32'sb00000000000000000000000000001000 
+	Parameter IDX_W bound to: 32'sb00000000000000000000000000000110 
+INFO: [Synth 8-6155] done synthesizing module 'text__parameterized5' (11#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/text.sv:10]
+INFO: [Synth 8-6155] done synthesizing module 'ENDGAME' (12#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/ENDGAME.sv:3]
+INFO: [Synth 8-226] default block is never used [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/gui.sv:83]
+INFO: [Synth 8-6155] done synthesizing module 'gui' (13#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/gui.sv:1]
+INFO: [Synth 8-6155] done synthesizing module 'vga_wrapper' (14#1) [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/new/vga_wrapper.sv:3]
+WARNING: [Synth 8-3331] design text__parameterized5 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized5 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized4 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized4 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized3 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized3 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized2 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized2 has unconnected port reset
+WARNING: [Synth 8-3331] design text__parameterized1 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized1 has unconnected port reset
+WARNING: [Synth 8-3331] design grid has unconnected port clk
+WARNING: [Synth 8-3331] design grid has unconnected port reset
+WARNING: [Synth 8-3331] design GAME has unconnected port data[31]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[30]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[29]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[28]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[27]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[26]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[25]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[24]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[23]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[22]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[21]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[20]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[19]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[18]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[17]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[16]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[15]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[14]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[13]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[12]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[11]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[10]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[9]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[8]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[7]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[6]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[5]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[4]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[3]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[2]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[1]
+WARNING: [Synth 8-3331] design GAME has unconnected port data[0]
+WARNING: [Synth 8-3331] design text__parameterized0 has unconnected port clk
+WARNING: [Synth 8-3331] design text__parameterized0 has unconnected port reset
+WARNING: [Synth 8-3331] design text has unconnected port clk
+WARNING: [Synth 8-3331] design text has unconnected port reset
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[31]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[30]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[29]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[28]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[27]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[26]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[25]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[24]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[23]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[22]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[21]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[20]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[19]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[18]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[17]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[16]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[15]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[14]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[13]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[12]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[11]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[10]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[9]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[8]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[7]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[6]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[5]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[4]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[3]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[2]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[1]
+WARNING: [Synth 8-3331] design game_logic has unconnected port data[0]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[11]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[10]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[9]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[8]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[7]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[6]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[5]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[4]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[3]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[2]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[1]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 779.000 ; gain = 243.477
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 779.000 ; gain = 243.477
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 779.000 ; gain = 243.477
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/ip/vga_clk/vga_clk/vga_clk_in_context.xdc] for cell 'u_vga_clk'
+Finished Parsing XDC File [c:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/ip/vga_clk/vga_clk/vga_clk_in_context.xdc] for cell 'u_vga_clk'
+Parsing XDC File [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/constrs_1/new/constraints.xdc]
+Finished Parsing XDC File [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/constrs_1/new/constraints.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/constrs_1/new/constraints.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/vga_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/vga_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 926.996 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 926.996 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for clk. (constraint file  c:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/ip/vga_clk/vga_clk/vga_clk_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for clk. (constraint file  c:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.srcs/sources_1/ip/vga_clk/vga_clk/vga_clk_in_context.xdc, line 4).
+Applied set_property DONT_TOUCH = true for u_vga_clk. (constraint file  auto generated constraint, line ).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'game_logic'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'CONF'
+INFO: [Synth 8-5544] ROM "ship_size" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "ship_size" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "next" won't be mapped to Block RAM because address size (3) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    INIT |                               00 |                               00
+                    CONF |                               01 |                               01
+                    GAME |                               10 |                               10
+                 ENDGAME |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'game_logic'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                      S5 |                              000 |                              000
+                      S4 |                              001 |                              001
+                     S3A |                              010 |                              010
+                     S3B |                              011 |                              011
+                      S2 |                              100 |                              100
+                    DONE |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'CONF'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------------+------------+----------+
+|      |RTL Partition             |Replication |Instances |
++------+--------------------------+------------+----------+
+|1     |font_rom                  |           7|      7876|
+|2     |text__GC0                 |           1|       387|
+|3     |INIT__GC0                 |           1|        35|
+|4     |text__parameterized0__GC0 |           1|       710|
+|5     |grid                      |           4|      8603|
+|6     |CONF__GC0                 |           1|       181|
+|7     |text__parameterized1__GC0 |           1|       480|
+|8     |text__parameterized2__GC0 |           1|       478|
+|9     |GAME__GC0                 |           1|       132|
+|10    |text__parameterized3__GC0 |           1|       638|
+|11    |text__parameterized4__GC0 |           1|       635|
+|12    |text__parameterized5__GC0 |           1|       391|
+|13    |ENDGAME__GC0              |           1|       121|
+|14    |gui__GC0                  |           1|       441|
+|15    |vga_wrapper__GC0          |           1|       910|
++------+--------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 15    
+	   3 Input     32 Bit       Adders := 16    
+	   2 Input     18 Bit       Adders := 2     
+	   2 Input     10 Bit       Adders := 9     
+	   2 Input      3 Bit       Adders := 3     
++---Registers : 
+	               18 Bit    Registers := 2     
+	               10 Bit    Registers := 2     
+	                1 Bit    Registers := 10    
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 2     
+	   4 Input     12 Bit        Muxes := 9     
+	   2 Input     12 Bit        Muxes := 15    
+	   5 Input     12 Bit        Muxes := 5     
+	   2 Input      7 Bit        Muxes := 11    
+	   5 Input      7 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 8     
+	   6 Input      3 Bit        Muxes := 2     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+	   6 Input      1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module text 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module INIT 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+Module text__parameterized0 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module grid 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     32 Bit       Adders := 4     
+	   2 Input     32 Bit       Adders := 2     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   5 Input     12 Bit        Muxes := 1     
+	   2 Input      4 Bit        Muxes := 2     
+Module CONF 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 4     
+	   5 Input      7 Bit        Muxes := 1     
+	   6 Input      3 Bit        Muxes := 2     
+	   6 Input      1 Bit        Muxes := 1     
+Module text__parameterized1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module text__parameterized2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module GAME 
+Detailed RTL Component Info : 
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 1     
+	   5 Input     12 Bit        Muxes := 1     
+Module text__parameterized3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module text__parameterized4 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
+	   2 Input      3 Bit       Adders := 1     
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input      7 Bit        Muxes := 1     
+Module text__parameterized5 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     32 Bit       Adders := 1     
+	   2 Input     10 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 2     
+	   2 Input      7 Bit        Muxes := 1     
+Module ENDGAME 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 1     
+Module vga_sync 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     10 Bit       Adders := 2     
++---Registers : 
+	               10 Bit    Registers := 2     
+Module gui 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input     12 Bit        Muxes := 1     
+Module clock_divider__1 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer__1 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module clock_divider 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     18 Bit       Adders := 1     
++---Registers : 
+	               18 Bit    Registers := 1     
+	                1 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     18 Bit        Muxes := 1     
+Module debouncer 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 4     
+Module game_logic 
+Detailed RTL Component Info : 
++---Muxes : 
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[11]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[10]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[9]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[8]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[7]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[6]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[5]
+WARNING: [Synth 8-3331] design vga_wrapper has unconnected port sw[4]
+INFO: [Common 17-14] Message 'Synth 8-3331' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------------+------------+----------+
+|      |RTL Partition             |Replication |Instances |
++------+--------------------------+------------+----------+
+|1     |font_rom                  |           6|       341|
+|2     |text__GC0                 |           1|       156|
+|3     |INIT__GC0                 |           1|        13|
+|4     |text__parameterized0__GC0 |           1|       101|
+|5     |grid                      |           1|      2056|
+|6     |CONF__GC0                 |           1|        95|
+|7     |text__parameterized1__GC0 |           1|        66|
+|8     |text__parameterized2__GC0 |           1|        71|
+|9     |GAME__GC0                 |           1|        56|
+|10    |text__parameterized3__GC0 |           1|        88|
+|11    |text__parameterized4__GC0 |           1|         1|
+|12    |text__parameterized5__GC0 |           1|       147|
+|13    |ENDGAME__GC0              |           1|        15|
+|14    |gui__GC0                  |           1|       177|
+|15    |vga_wrapper__GC0          |           1|       142|
+|16    |grid__1                   |           1|      2056|
+|17    |grid__2                   |           1|      2093|
+|18    |grid__3                   |           1|      1572|
++------+--------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5578] Moved timing constraint from pin 'u_vga_clk/clk_out1' to pin 'u_vga_clk/bbstub_clk_out1/O'
+INFO: [Synth 8-5819] Moved 1 constraints on hierarchical pins to their respective driving/loading pins
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 926.996 ; gain = 391.473
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++------+--------------------------+------------+----------+
+|      |RTL Partition             |Replication |Instances |
++------+--------------------------+------------+----------+
+|1     |font_rom                  |           6|       341|
+|2     |text__GC0                 |           1|       156|
+|3     |INIT__GC0                 |           1|        13|
+|4     |text__parameterized0__GC0 |           1|       101|
+|5     |grid                      |           1|      2056|
+|6     |text__parameterized1__GC0 |           1|        66|
+|7     |text__parameterized2__GC0 |           1|        71|
+|8     |GAME__GC0                 |           1|        56|
+|9     |text__parameterized3__GC0 |           1|        88|
+|10    |text__parameterized4__GC0 |           1|         1|
+|11    |text__parameterized5__GC0 |           1|       147|
+|12    |ENDGAME__GC0              |           1|        15|
+|13    |gui__GC0                  |           1|       177|
+|14    |grid__1                   |           1|      2056|
+|15    |grid__2                   |           1|      2093|
+|16    |grid__3                   |           1|      1572|
+|17    |vga_wrapper_GT0           |           1|       236|
++------+--------------------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1031.633 ; gain = 496.109
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |vga_clk       |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |vga_clk |     1|
+|2     |CARRY4  |  1395|
+|3     |LUT1    |   551|
+|4     |LUT2    |  4361|
+|5     |LUT3    |    76|
+|6     |LUT4    |    56|
+|7     |LUT5    |   146|
+|8     |LUT6    |   312|
+|9     |MUXF7   |    18|
+|10    |MUXF8   |     6|
+|11    |FDCE    |    71|
+|12    |IBUF    |     3|
+|13    |OBUF    |    14|
++------+--------+------+
+
+Report Instance Areas: 
++------+-------------------+---------------------+------+
+|      |Instance           |Module               |Cells |
++------+-------------------+---------------------+------+
+|1     |top                |                     |  7010|
+|2     |  game_logic_inst  |game_logic           |     8|
+|3     |  gui_inst         |gui                  |  6876|
+|4     |    INIT_inst      |INIT                 |    91|
+|5     |      text_inst    |text                 |    91|
+|6     |        font_inst  |font_rom             |    91|
+|7     |    END_inst       |ENDGAME              |   167|
+|8     |      press_text   |text__parameterized5 |   110|
+|9     |        font_inst  |font_rom_4           |   110|
+|10    |      text_p1      |text__parameterized3 |    57|
+|11    |        font_inst  |font_rom_3           |    57|
+|12    |    CONF_inst      |CONF                 |  3276|
+|13    |      player_grid  |grid_5               |  1605|
+|14    |      preview_grid |grid_6               |  1605|
+|15    |      title        |text__parameterized0 |    60|
+|16    |        font_inst  |font_rom_7           |    60|
+|17    |    GAME_inst      |GAME                 |  2819|
+|18    |      enemy_grid   |grid                 |  1208|
+|19    |      player_grid  |grid_2               |  1611|
+|20    |    vga_sync_unit  |vga_sync             |   512|
+|21    |  u_db_gameChange  |debouncer            |    54|
+|22    |    u_div          |clock_divider_1      |    48|
+|23    |  u_db_shipNext    |debouncer_0          |    53|
+|24    |    u_div          |clock_divider        |    48|
++------+-------------------+---------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1043.039 ; gain = 507.516
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 12 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:22 ; elapsed = 00:00:27 . Memory (MB): peak = 1043.039 ; gain = 359.520
+Synthesis Optimization Complete : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1043.039 ; gain = 507.516
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 1419 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1043.039 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+65 Infos, 200 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 1043.039 ; gain = 748.551
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1043.039 ; gain = 0.000
+WARNING: [Constraints 18-5210] No constraints selected for write.
+Resolution: This message can indicate that there are no constraints for the design, or it can indicate that the used_in flags are set such that the constraints are ignored. This later case is used when running synth_design to not write synthesis constraints to the resulting checkpoint. Instead, project constraints are read when the synthesized design is opened.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/fabia/Documents/TEC/tallerdigitales/proyecto_battleship/Etapa_2/vga/vga.runs/synth_1/vga_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file vga_wrapper_utilization_synth.rpt -pb vga_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 23 20:54:09 2025...

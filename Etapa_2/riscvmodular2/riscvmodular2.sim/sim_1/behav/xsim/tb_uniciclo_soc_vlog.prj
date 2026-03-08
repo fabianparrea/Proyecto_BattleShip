@@ -1,0 +1,49 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../riscvmodular2.srcs/sources_1/ip/clk_wiz_1" --include "../../../../riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1" \
+"../../../../riscvmodular2.srcs/sources_1/ip/fifo_generator_0/sim/fifo_generator_0.v" \
+"../../../../riscvmodular2.srcs/sources_1/ip/dist_mem_gen_1/sim/dist_mem_gen_1.v" \
+"../../../../riscvmodular2.srcs/sources_1/ip/dist_mem_gen_0/sim/dist_mem_gen_0.v" \
+"../../../../riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0_clk_wiz.v" \
+"../../../../riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1/clk_wiz_0.v" \
+
+sv xil_defaultlib  --include "../../../../riscvmodular2.srcs/sources_1/ip/clk_wiz_1" --include "../../../../riscvmodular2.srcs/sources_1/ip/clk_wiz_0_1" \
+"../../../../riscvmodular2.srcs/sources_1/new/ALUctrl.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/CONF.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/ENDGAME.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/GAME.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/INIT.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/alu.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/clock_divider.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/control.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/dataMem_ip.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/debouncer.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/font_rom.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/game_logic.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/grid.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/gui.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/immGen.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/instruction_rom_ip.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/mux21.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/pc.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/pc_next.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_7segm.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_bus.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_leds.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_mando.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_timer.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_uart.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/periph_vga.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/register.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/text.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/uart_ctrl_reg.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/uart_top_integrado.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/uniciclo.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/uniciclo_soc.sv" \
+"../../../../riscvmodular2.srcs/sources_1/new/vga_sync.sv" \
+"../../../../riscvmodular2.srcs/sim_1/new/tb_uniciclo_soc.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

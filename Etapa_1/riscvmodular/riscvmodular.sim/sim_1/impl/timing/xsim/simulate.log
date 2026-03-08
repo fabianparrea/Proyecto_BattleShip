@@ -1,0 +1,40 @@
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+==============================================
+[TB] Inicio de simulación (POST-IMPLEMENTACIÓN)
+==============================================
+[6000] [UART_LINE] tx=1
+[10000000] [TB] Reset desactivado tras 10 us
+[10005000] [CORE] PC_vis=0  instr=0x00100293  active_flag=1
+[10035000] [CORE] PC_vis=1  instr=0x01029293  active_flag=1
+[12465000] [CORE] PC_vis=2  instr=0x04428293  active_flag=1
+[12525000] [CORE] PC_vis=3  instr=0x04428293  active_flag=1
+[12595000] [CORE] PC_vis=4  instr=0x04800393  active_flag=1
+[12655000] [CORE] PC_vis=5  instr=0x0072a023  active_flag=1
+[12715000] [CORE] PC_vis=6  instr=0x06f003b3  active_flag=1
+[12775000] [CORE] PC_vis=7  instr=0x06f00393  active_flag=1
+[12845000] [CORE] PC_vis=8  instr=0x06c00393  active_flag=1
+[12905000] [CORE] PC_vis=9  instr=0x0072a023  active_flag=1
+[12965000] [CORE] PC_vis=10  instr=0x063003b3  active_flag=1
+[13025000] [CORE] PC_vis=11  instr=0x06100393  active_flag=1
+[13095000] [CORE] PC_vis=12  instr=0x02100393  active_flag=1
+[13155000] [CORE] PC_vis=13  instr=0x0072a023  active_flag=1
+[13215000] [CORE] PC_vis=14  instr=0x00f003b3  active_flag=1
+[13275000] [CORE] PC_vis=15  instr=0x00d00393  active_flag=1
+[13345000] [CORE] PC_vis=16  instr=0x00a00393  active_flag=1
+[13405000] [CORE] PC_vis=17  instr=0x0072a023  active_flag=1
+[13465000] [CORE] PC_vis=18  instr=0x003003b3  active_flag=1
+[13525000] [CORE] PC_vis=19  instr=0x00100393  active_flag=1
+[13595000] [CORE] PC_vis=20  instr=0x0000006f  active_flag=1
+[29776000] [UART_LINE] tx=0
+[64526000] [UART_LINE] tx=1
+[73213000] [UART_LINE] tx=0
+[90588000] [UART_LINE] tx=1
+[99276000] [UART_LINE] tx=0
+[107963000] [UART_LINE] tx=1
+[110000000] [TB] Fin de la simulación
+$finish called at time : 110 us : File "C:/Users/fabia/Documents/TEC/riscvmodular/riscvmodular.srcs/sim_1/new/tb_uniciclo.sv" Line 68
+[134026000] [UART_LINE] tx=0
+[142713000] [UART_LINE] tx=1
+[177463000] [UART_LINE] tx=0
+[186151000] [UART_LINE] tx=1

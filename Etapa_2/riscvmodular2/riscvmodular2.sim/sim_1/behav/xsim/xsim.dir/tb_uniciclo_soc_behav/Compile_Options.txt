@@ -1,0 +1,1 @@
+-wto "908ac225747a4da79c996284ff11a1bd" --incr --debug "typical" --relax --mt "2" -L "fifo_generator_v13_2_4" -L "xil_defaultlib" -L "dist_mem_gen_v8_0_13" -L "unisims_ver" -L "unimacro_ver" -L "secureip" -L "xpm" --snapshot "tb_uniciclo_soc_behav" "xil_defaultlib.tb_uniciclo_soc" "xil_defaultlib.glbl" -log "elaborate.log" 

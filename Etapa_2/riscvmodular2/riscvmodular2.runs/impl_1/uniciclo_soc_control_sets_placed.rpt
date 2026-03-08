@@ -1,0 +1,134 @@
+Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2019.1 (win64) Build 2552052 Fri May 24 14:49:42 MDT 2019
+| Date         : Wed Nov 26 02:35:20 2025
+| Host         : FabianLaptop running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file uniciclo_soc_control_sets_placed.rpt
+| Design       : uniciclo_soc
+| Device       : xc7a35t
+-----------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    56 |
+|    Minimum number of control sets                        |    56 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   136 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    56 |
+| >= 0 to < 4        |     7 |
+| >= 4 to < 6        |     8 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     7 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     1 |
+| >= 14 to < 16      |     1 |
+| >= 16              |    31 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              38 |           22 |
+| No           | No                    | Yes                    |             222 |           58 |
+| No           | Yes                   | No                     |              63 |           31 |
+| Yes          | No                    | No                     |               8 |            2 |
+| Yes          | No                    | Yes                    |             214 |           69 |
+| Yes          | Yes                   | No                     |             175 |           48 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+-----------------------------------------------------------------------------------------------------------------------+--------------------------------------------+------------------+----------------+
+|     Clock Signal     |                                                     Enable Signal                                                     |              Set/Reset Signal              | Slice Load Count | Bel Load Count |
++----------------------+-----------------------------------------------------------------------------------------------------------------------+--------------------------------------------+------------------+----------------+
+|  u_clk/inst/clk_out1 | u_dbus/u_mando/u_db0/u_div/clk_out_en                                                                                 | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mando/u_db2/u_div/clk_out_en_reg_0                                                                           | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mando/u_db3/u_div/clk_out_en_reg_0                                                                           | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mando/u_db4/u_div/clk_out_en_reg_0                                                                           | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mando/u_db5/u_div/clk_out_en_reg_0                                                                           | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mando/u_db1/u_div/clk_out_en_reg_0                                                                           | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_uart/U_TX/baud_rate_clk_reg_n_0                                                            | reset_core_IBUF                            |                1 |              1 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_uart/U_TX/FSM_onehot_tx_state[3]_i_1_n_0                                                   | reset_core_IBUF                            |                1 |              4 |
+|  u_clk/inst/clk_out1 | u_irom/reg_gameChange_flag                                                                                            | reset_core_IBUF                            |                1 |              4 |
+|  u_clk/inst/clk_out1 | u_irom/active_flag_OBUF_inst_i_3_0[0]                                                                                 | reset_core_IBUF                            |                1 |              4 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_regs/E[0]                                                                                  | reset_core_IBUF                            |                1 |              4 |
+|  u_clk/inst/clk_out1 | u_irom/active_flag_OBUF_inst_i_3_1[0]                                                                                 | reset_core_IBUF                            |                1 |              4 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_uart/U_RX/bit_duration_count[3]_i_1_n_0                                                    | reset_core_IBUF                            |                1 |              4 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/FSM_onehot_txst[4]_i_1_n_0                                                                   | reset_core_IBUF                            |                1 |              5 |
+|  u_clk/inst/clk_out1 | u_irom/running_reg[0]                                                                                                 | reset_core_IBUF                            |                2 |              5 |
+|  u_clk/inst/clk_out1 | u_irom/reg_cursor_x[3]_i_2_0[0]                                                                                       | reset_core_IBUF                            |                3 |              8 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/dato_rd_latch                                                                                | reset_core_IBUF                            |                3 |              8 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/tx_data_hold_0                                                                               | reset_core_IBUF                            |                2 |              8 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_uart/U_RX/rx_data_out[7]_i_1_n_0                                                           | reset_core_IBUF                            |                2 |              8 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_uart/U_TX/stored_data_0                                                                    |                                            |                2 |              8 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_fifo_rx/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/E[0]       | reset_core_IBUF                            |                3 |              9 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_fifo_tx/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/E[0]       | reset_core_IBUF                            |                3 |              9 |
+|  u_clk/inst/clk_out1 |                                                                                                                       | u_irom/AluCtrl[3]                          |                8 |             10 |
+|  u_clk/inst/clk_out2 | u_dbus/u_vga/gui_inst/vga_sync_unit/v_count                                                                           | u_dbus/u_vga/gui_inst/vga_sync_unit/AR[0]  |                4 |             12 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/gap_cnt[15]_i_2_n_0                                                                          | u_dbus/u_mem_uart/u_uart/u_uart/U_TX/SR[0] |                4 |             14 |
+|  u_clk/inst/clk_out1 | u_irom/leds_out[15]_i_4_0[0]                                                                                          | reset_core_IBUF                            |                6 |             16 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_fifo_tx/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/grss.rsts/E[0]       | reset_core_IBUF                            |                5 |             18 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_fifo_tx/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/wr_en_0[0] | reset_core_IBUF                            |                5 |             18 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_fifo_rx/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/grss.rsts/E[0]       | reset_core_IBUF                            |                4 |             18 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_uart/u_fifo_rx/U0/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/wr_en_0[0] | reset_core_IBUF                            |                4 |             18 |
+|  u_clk/inst/clk_out1 | u_dbus/u_timer/p_1_in[1]                                                                                              | u_dbus/u_timer/prescaler[0]_i_1_n_0        |                6 |             24 |
+|  u_clk/inst/clk_out1 | u_irom/E[0]                                                                                                           | reset_core_IBUF                            |               11 |             32 |
+|  u_clk/inst/clk_out1 | u_irom/u_dmem_i_8_0[0]                                                                                                | reset_core_IBUF                            |                8 |             32 |
+|  u_clk/inst/clk_out1 | u_irom/reg_winner_i_3_0[0]                                                                                            | reset_core_IBUF                            |                9 |             32 |
+|  u_clk/inst/clk_out1 | u_irom/reg_player_hits[31]_i_2_0[0]                                                                                   | reset_core_IBUF                            |               10 |             32 |
+|  u_clk/inst/clk_out1 | u_irom/reg_enemy_misses[31]_i_2_0[0]                                                                                  | reset_core_IBUF                            |                9 |             32 |
+|  u_clk/inst/clk_out2 |                                                                                                                       | u_dbus/u_vga/gui_inst/vga_sync_unit/AR[0]  |                8 |             35 |
+|  u_clk/inst/clk_out1 |                                                                                                                       |                                            |               22 |             38 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_640_703_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_576_639_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_64_127_0_2_i_1_n_0     |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_704_767_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_832_895_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_768_831_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_960_1023_0_2_i_1_n_0   |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_0_63_0_2_i_1_n_0       |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_128_191_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_256_319_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_192_255_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_384_447_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_320_383_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_896_959_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_448_511_0_2_i_1_n_0    |                                            |               11 |             44 |
+|  u_clk/inst/clk_out1 | u_dbus/u_mem_uart/u_dmem/u_dmem/U0/synth_options.dist_mem_inst/gen_sdp_ram.sdpram_inst/ram_reg_512_575_0_2_i_1_n_0    |                                            |               11 |             44 |
+| ~u_clk/inst/clk_out1 | u_irom/p_0_in                                                                                                         |                                            |               12 |             96 |
+|  u_clk/inst/clk_out1 |                                                                                                                       | reset_core_IBUF                            |               73 |            240 |
++----------------------+-----------------------------------------------------------------------------------------------------------------------+--------------------------------------------+------------------+----------------+
+
+

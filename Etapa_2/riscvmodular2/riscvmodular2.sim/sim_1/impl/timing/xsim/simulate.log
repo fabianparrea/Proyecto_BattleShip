@@ -1,0 +1,5 @@
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+[0] [TB] Inicio de simulación
+[10000000] [TB] Quitando reset_core tras 10000000 ns (lock clk_wiz simulado)
+[10000000] [TB] Fase 1: calentando core durante 200000000 ns...
